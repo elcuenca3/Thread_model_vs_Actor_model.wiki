@@ -16,6 +16,9 @@ Los actores pueden crear otros actores y tienen la capacidad de supervisar a los
 * Un actor encapsula parte de su estado y lógica de aplicación.
 * el sistema de actores está organizado en una jerarquía en forma de árbol.
 
+## Video
+* [Video](https://www.youtube.com/watch?v=HV6gv0OcupU) 
+
 ## Bibliografía 
 
 * [Bibliografía 1](https://www.geeksforgeeks.org/thread-models-in-operating-system/)
